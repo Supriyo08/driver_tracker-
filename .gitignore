@@ -1,0 +1,86 @@
+# Platform-specific rules also live in android/.gitignore and ios/.gitignore.
+#
+# Keep these committed:
+#   pubspec.lock                          exact dependency versions
+#   .metadata                             used by `flutter upgrade` / migrate
+#   web/sqlite3.wasm, web/sqflite_sw.js   SQLite for the web build; without
+#                                         them records are lost on reload
+
+# Secrets and signing files: never commit
+.env
+.env.*
+!.env.example
+key.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*.cer
+*.mobileprovision
+
+# Local data: a database copied off a device contains real driver locations
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+migrate_working_dir/
+coverage/
+**/doc/api/
+
+# Symbols and obfuscation maps
+app.*.symbols
+app.*.map.json
+
+# Built apps
+*.apk
+*.aab
+*.ipa
+
+# Logs and temporary files
+*.log
+*.class
+*.swp
+*.tmp
+
+# IDE and tools
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.history/
+
+# macOS (._* files appear on external drives)
+.DS_Store
+._*
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS
+.build/
+.swiftpm/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/.last_build_id
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
